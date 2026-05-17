@@ -1,0 +1,27 @@
+[HOOK]
+“This serum changed my confidence.”
+
+[SCENE 1]
+(Selfie without makeup)
+“I struggled with acne and dark spots for months.”
+
+[TEXT OVERLAY]
+“Before 😭”
+
+[SCENE 2]
+(Holding LumiSkin serum)
+“Then I tried LumiSkin’s acne serum…”
+
+[SCENE 3]
+(Applying product aesthetic shots)
+“And honestly my skin started improving within weeks.”
+
+[TEXT OVERLAY]
+“Glowing skin ✨”
+
+[SCENE 4]
+(After reveal)
+“I finally feel confident without makeup.”
+
+[CTA]
+“If acne affects your confidence too, try this once.”
